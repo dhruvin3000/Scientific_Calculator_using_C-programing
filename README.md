@@ -1,1 +1,0 @@
-# Scientific_Calculator_using_C-programing
